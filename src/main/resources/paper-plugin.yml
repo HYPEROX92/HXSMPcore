@@ -1,0 +1,5 @@
+name: SmpCore
+version: 1.3.0
+main: me.smp.core.Main
+bootstrapper: me.smp.core.MenuBootstrap
+api-version: '26.3'

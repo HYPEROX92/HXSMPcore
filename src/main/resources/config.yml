@@ -1,0 +1,12 @@
+# Chunk radius loaded before a teleport (3 = 7x7 chunks)
+preload-radius: 3
+# Ready-made RTP spots kept per dimension
+rtp-pool-size: 2
+combat-seconds: 20
+kit-limit: 5
+tpa-expire-seconds: 60
+# Sends player IPs to ip-api.com to show their region. Set false to disable.
+region-lookup: true
+shards-per-kill: 10
+# Seconds before killing the same player pays shards again (0 = no limit)
+repeat-kill-cooldown-seconds: 0
